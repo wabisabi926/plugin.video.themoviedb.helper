@@ -3583,6 +3583,21 @@ msgctxt "#32772"
 msgid "Choose which extra fanart slots (fanart1 to fanart9) are included when cycling image sources such as Art(fanart{x}). The main fanart is always included."
 msgstr ""
 
+#: /resources/tmdbhelper/lib/script/method/tmdb.py
+msgctxt "#32773"
+msgid "Choose media type"
+msgstr ""
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32774"
+msgid "List name"
+msgstr ""
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32775"
+msgid "List description"
+msgstr ""
+
 #: /resources/settings.xml
 msgctxt "#32801"
 msgid "By airdate"
@@ -3602,21 +3617,6 @@ msgstr "Today's episodes"
 msgctxt "#32804"
 msgid "Last week's episodes"
 msgstr "Last week's episodes"
-
-#: /resources/tmdbhelper/lib/script/method/tmdb.py
-msgctxt "#32805"
-msgid "Choose mediatype"
-msgstr "Choose mediatype"
-
-#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
-msgctxt "#32806"
-msgid "List name"
-msgstr "List name"
-
-#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
-msgctxt "#32807"
-msgid "List description"
-msgstr "List description"
 
 #: /resources/tmdbhelper/lib/script/method/modify_identifier.py
 msgctxt "#32808"

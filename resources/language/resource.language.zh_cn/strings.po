@@ -3603,6 +3603,21 @@ msgctxt "#32772"
 msgid "Choose which extra fanart slots (fanart1 to fanart9) are included when cycling image sources such as Art(fanart{x}). The main fanart is always included."
 msgstr "选择轮播图像来源（如 Art(fanart{x})）时包含哪些额外背景图位（fanart1 至 fanart9）。主背景图始终包含。"
 
+#: /resources/tmdbhelper/lib/script/method/tmdb.py
+msgctxt "#32773"
+msgid "Choose media type"
+msgstr "选择媒体类型"
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32774"
+msgid "List name"
+msgstr "列表名称"
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32775"
+msgid "List description"
+msgstr "列表描述"
+
 #: /resources/settings.xml
 msgctxt "#32801"
 msgid "By airdate"
@@ -3622,21 +3637,6 @@ msgstr "今日剧集"
 msgctxt "#32804"
 msgid "Last week's episodes"
 msgstr "上周剧集"
-
-#: /resources/tmdbhelper/lib/script/method/tmdb.py
-msgctxt "#32805"
-msgid "Choose mediatype"
-msgstr "选择媒体类型"
-
-#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
-msgctxt "#32806"
-msgid "List name"
-msgstr "列表名称"
-
-#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
-msgctxt "#32807"
-msgid "List description"
-msgstr "列表描述"
 
 #: /resources/tmdbhelper/lib/script/method/modify_identifier.py
 msgctxt "#32808"
